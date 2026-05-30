@@ -20,15 +20,14 @@ PROD_REQUIREMENTS = [
 ]
 
 DEV_REQUIREMENTS = [
-    'pyodbc==4.0.30',
+    'pyodbc>=5.1.0',
     'lxml==4.4.1',
-    'pandas==1.3.3',
+    'pandas>=2.2.0',
     'paramiko==2.10.4'
 ]
 
 DOC_REQUIREMENTS = [
     'Sphinx>=4.3.2',
-    'sphinxcontrib-napoleon~=0.7',
     'sphinx-rtd-theme~=1.0.0',
     'sphinx-rtd-dark-mode~=1.2.4',
 ]
